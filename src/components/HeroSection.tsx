@@ -20,7 +20,7 @@ const HeroSection = () => {
               </span>
             </div>
             
-            <h1 className="text-5xl lg:text-7xl font-bold leading-tight tracking-tight">
+            <h1 className="text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
               Manage Everything in
               <span className="block text-gradient animate-pulse-glow">
                 One Powerful CRM

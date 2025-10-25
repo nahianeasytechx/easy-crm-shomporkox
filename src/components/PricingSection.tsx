@@ -6,50 +6,51 @@ const plans = [
     name: "Starter",
     price: "499 BDT",
     period: "/month",
-    description: "Perfect for small teams getting started",
+    description: "Perfect for small teams or startups just getting started.",
     features: [
-      "Up to 5 users",
-      "100 leads/month",
-      "Basic reporting",
-      "Email support",
-      "5 GB storage"
-      
+      " Up to 4 users",
+      " 100 leads/month",
+      " Basic reports & dashboards",
+      " Email support",
+      " 5 GB secure cloud storage",
+      " Mobile app access"
+
     ],
+         button:"Start Free Trial",
     popular: false
   },
   {
     name: "Professional",
     price: "899 BDT",
     period: "/month",
-    description: "Ideal for growing businesses",
+    description: "Ideal for growing teams managing multiple clients and projects.",
     features: [
-      "Up to 25 users",
-      "Unlimited leads",
-      "Advanced analytics",
-      "Priority support",
-      "50 GB storage",
-      "API access",
-      "Custom integrations",
-      "Team collaboration tools"
+      " Up to 8 users",
+      " Unlimited leads",
+      " Advanced analytics dashboard",
+      " Priority support",
+      " 25 GB secure cloud storage",
+      " API & integrations",
+      " Team collaboration tools"
     ],
+        button:"Upgrade to Professional",
     popular: true
   },
   {
     name: "Enterprise",
-    price: "1,299 BDT",
+    price: "1,299 BDT ",
     period: "/month",
-    description: "For large organizations with advanced needs",
+    description: "For agencies & large organizations needing flexibility and control. + Customization fee (applicable on conditions)",
     features: [
-      "Unlimited users",
-      "Unlimited everything",
-      "White-label options",
-      "Dedicated support",
-      "Unlimited storage",
-      "Advanced security",
-      "Custom development",
-      "SLA guarantee",
-      "On-premise deployment"
+      " Up to 12 users (expandable)",
+      " Custom modules & integrations",
+      " White-label branding",
+      " Dedicated account manager",
+      " Unlimited storage",
+      " Advanced security setup",
+      " On-premise deployment option"
     ],
+    button:"Request Custom Demo",
     upcoming: true
   }
 ];
@@ -78,8 +79,8 @@ const PricingSection = () => {
             <div
               key={index}
               className={`relative p-10 rounded-3xl border transition-all duration-500 animate-scale-up hover:scale-105 ${plan.popular
-                  ? 'border-primary shadow-primary bg-card md:scale-105 md:hover:scale-110'
-                  : 'border-border bg-card/50 backdrop-blur-sm hover:border-primary/50 hover:shadow-lg'
+                ? 'border-primary shadow-primary bg-card md:scale-105 md:hover:scale-110'
+                : 'border-border bg-card/50 backdrop-blur-sm hover:border-primary/50 hover:shadow-lg'
                 }`}
               style={{ animationDelay: `${index * 100}ms` }}
             >
@@ -94,7 +95,7 @@ const PricingSection = () => {
               {plan.upcoming && (
                 <div className="absolute -top-5 left-1/2 -translate-x-1/2 animate-pulse-glow">
                   <span className="px-6 py-2 bg-gradient-primary text-primary-foreground text-sm font-bold rounded-full shadow-lg">
-                  Upcoming
+                    Upcoming
                   </span>
                 </div>
               )}
@@ -122,7 +123,7 @@ const PricingSection = () => {
                 size="lg"
                 onClick={() => window.open('https://easytechsolutions.xyz/easy_data/easy_lead_management/', '_blank')}
               >
-                Start Free Trial
+              {plan.button}
               </Button>
             </div>
           ))}
